@@ -5,3 +5,18 @@ OSL™ ITS는 공공기관 정보시스템 구축에 폭넓게 활용되는 전�
 오픈소스로 구성되어 지속적으로 업데이트가 될 수 있으며, 다양한 오픈소스 간의 호환이 가능합니다.
 
 HTML5 웹표준 준수로 멀티 브라우저 지원 및 Non-ActiveX 환경을 준수합니다.
+
+
+
+
+### Resources (KOREAN)
+
+* [설치 가이드](https://github.com/jht3820/oslits/blob/master/README_KR.md)
+* [전자정부 표준프레임워크 개발환경](https://www.egovframe.go.kr/EgovDevEnvReleaseNote.jsp?menu=3&submenu=2)
+* [전자정부 표준프레임임워크 개발환경 다운로드](https://www.egovframe.go.kr/EgovDevEnvRelease_300.jsp?menu=3&submenu=2&leftsub=2)
+
+
+### Resources (ENGLISH)
+* [Installation guide](https://github.com/jht3820/oslits/blob/master/README.md)
+* [E-Government Standard Framework Development Environment](https://www.egovframe.go.kr/EgovDevEnvReleaseNote.jsp?menu=3&submenu=2)
+* [E-Government Standard Framework Development Environment Download](https://www.egovframe.go.kr/EgovDevEnvRelease_300.jsp?menu=3&submenu=2&leftsub=2)
